@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/wake-word-detection/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -15,7 +16,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/wake-word-detect
 
 A hands-on follow-on course that turns a wake-word detector into a cloud-connected smart speaker on a Pico 2 W.
 
-This is an interactive, AI-assisted intelligent textbook built with MkDocs and the Material theme. This book is still in an early stage of development, so counts below will grow as content is added.
+This is an interactive, AI-assisted intelligent textbook built with MkDocs and the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team). This book is still in an early stage of development, so counts below will grow as content is added.
 
 ## Site Status and Metrics
 
@@ -43,6 +44,7 @@ cd wake-word-detection
 
 ```bash
 pip install mkdocs mkdocs-material
+pip install zensical  # the Rust-based successor to MkDocs; also supported
 ```
 
 ### Build and Serve Locally
@@ -50,6 +52,8 @@ pip install mkdocs mkdocs-material
 ```bash
 mkdocs build
 mkdocs serve
+# or: zensical build -s
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`.
@@ -97,6 +101,7 @@ This work is licensed under the [Creative Commons Attribution-NonCommercial-Shar
 ## Acknowledgements
 
 - **[MkDocs](https://www.mkdocs.org/)** and **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Static site generator and theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Learning graph visualization
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting
