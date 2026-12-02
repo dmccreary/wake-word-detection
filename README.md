@@ -56,9 +56,12 @@ Open your browser to `http://localhost:8000`.
 
 ### Deploy to GitHub Pages
 
-```bash
-mkdocs gh-deploy
-```
+This book is built and deployed with [Zensical](https://zensical.org/), the
+Rust-based successor to MkDocs from the Material for MkDocs team, via a
+GitHub Actions workflow (`.github/workflows/docs.yml`). Pushing to `main`
+triggers the deploy automatically — there's no `mkdocs gh-deploy` step to
+run by hand anymore. `mkdocs build --strict` remains the local safety net
+for nav/link errors.
 
 ## Repository Structure
 
